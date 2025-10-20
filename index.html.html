@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Efeito Visual Studios</title>
+    <style>
+        /* Cores principais */
+        :root {
+            --azul: #246bff;
+            --vermelho: #ff3b3b;
+            --roxo: #7a1fff;
+            --branco: #ffffff;
+            --preto: #0b0c10;
+            --cinza-claro: #f5f5f5;
+        }
+        /* Reset e base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--cinza-claro);
+            color: var(--preto);
+            line-height: 1.6;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Cabeçalho e logo */
+        header {
+            background: var(--branco);
+            padding: 20px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .logo img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+        }
+        .logo h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--preto);
+        }
+
+        /* Botão contato fixo no canto inferior direito */
+        .btn-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: linear-gradient(45deg, var(--azul), var(--vermelho), var(--roxo));
+            color: var(--branco);
+            padding: 15px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 4px 15px rgba(36, 107, 255, 0.6);
+            cursor: pointer;
+            border: none;
+            transition: background 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 1100;
+        }
+        .btn-whatsapp:hover {
+            background: linear-gradient(45deg, var(--roxo), var(--vermelho), var(--azul));
+            box-shadow: 0 6px 20px rgba(122, 31, 255, 0.8);
+        }
+        .btn-whatsapp svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--branco);
+        }
+        
+        /* Container de conteúdo principal */
+        .container {
+            max-width: 960px;
+            margin: 40px auto;
+            padding: 0 15px;
+        }
+
+        /* Seções e títulos */
+        section {
+            margin-bottom: 50px;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--azul);
+            border-bottom: 3px solid var(--vermelho);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Estilos para subtópicos com emojis */
+        .subtitle {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin-bottom: 15px;
+        }
+
+        /* Parágrafos */
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            color: #222;
+        }
+
+        /* Listas */
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+            list-style-type: disc;
+            color: #444;
+        }
+
+        /* Pacotes e serviços destacados com cores dos pacotes */
+        .pacote {
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            color: var(--branco);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .pacote.azul {
+            background: var(--azul);
+        }
+        .pacote.vermelho {
+            background: var(--vermelho);
+        }
+        .pacote.amarelo {
+            background: #f4b400; /* amarelo mais agradável */
+            color: #222;
+        }
+        .pacote.roxo {
+            background: var(--roxo);
+        }
+
+        .pacote h3 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        /* Preço destacado */
+        .preco {
+            font-weight: 900;
+            font-size: 1.3rem;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 20px 15px;
+            background: var(--branco);
+            border-top: 1px solid #ddd;
+            color: #555;
+            font-size: 0.9rem;
+            margin-top: 30px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px auto;
+                padding: 0 10px;
+            }
+            .btn-whatsapp {
+                font-size: 0.9rem;
+                padding: 12px 16px;
+            }
+            header {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="https://i.imgur.com/2Xcc8XJ.png" alt="Logotipo Efeito Visual Studios" />
+        <h1>Efeito Visual Studios</h1>
+    </div>
+</header>
+
+<div class="container">
+
+    <section id="quem-somos">
+        <h2>💼 Quem Somos</h2>
+        <p>A Efeito Visual Studios é um estúdio de marketing e comunicação visual especializado em impulsionar a visibilidade de marcas no ambiente digital e físico.</p>
+        <p>Combinamos estratégias de marketing, design criativo e impressão profissional para entregar resultados reais e duradouros.</p>
+        <p>Nosso objetivo é ajudar empresas, empreendedores e marcas locais a atraírem mais atenção, clientes e credibilidade, tanto nas redes sociais quanto nas ruas.</p>
+        <p>Cuidamos de toda a jornada visual do seu negócio — desde a criação da arte, até a impressão e instalação de lonas, adesivos e fachadas personalizadas.</p>
+    </section>
+
+    <section id="oque-fazemos">
+        <h2>🎯 O que fazemos</h2>
+        <p><strong>Marketing Digital:</strong> criação de conteúdo estratégico, gestão de Instagram, design de posts e campanhas pagas.</p>
+        <p><strong>Design Gráfico:</strong> desenvolvimento de logotipos, identidade visual, banners e materiais promocionais.</p>
+        <p><strong>Impressão e Instalação:</strong> produção e aplicação de lonas, adesivos e painéis personalizados com acabamento profissional.</p>
+        <p>Cada projeto é feito de forma planejada e personalizada, garantindo que sua marca se destaque, conquiste visibilidade e cause uma excelente primeira impressão.</p>
+    </section>
+
+    <section id="transforme-sua-marca">
+        <h2>🚀 Transforme sua marca em destaque</h2>
+        <p>Seja nas redes sociais ou na fachada do seu negócio, nós ajudamos sua empresa a ser vista, lembrada e escolhida.</p>
+        <p>Entre em contato conosco e descubra como podemos impulsionar sua presença e valorizar sua marca.</p>
+        <p><strong>📞 Fale conosco e peça seu orçamento!</strong></p>
+    </section>
+
+    <section id="planos">
+        <h2>Planos e Serviços</h2>
+
+        <div class="pacote azul">
+            <h3>🟢 Pacote Digital — Presença Online <span class="preco">(R$600/mês)</span></h3>
+            <ul>
+                <li>12 posts feed/mês (3 por semana)</li>
+                <li>8 stories/mês</li>
+                <li>Criação da identidade visual</li>
+                <li>Relatório mensal</li>
+            </ul>
+        </div>
+
+        <div class="pacote roxo">
+            <h3>🔵 Pacote Completo — Visibilidade Total <span class="preco">(R$1.200–R$1.800/mês)</span></h3>
+            <ul>
+                <li>16 posts + 4 Reels + 12 stories</li>
+                <li>1 arte para banner/lona por mês</li>
+                <li>Estratégia de crescimento + hashtags</li>
+                <li>1 campanha de anúncio (cliente paga orçamento)</li>
+                <li>Relatório e consultoria quinzenal</li>
+            </ul>
+        </div>
+
+        <div class="pacote vermelho">
+            <h3>🔴 Pacote Premium — Digital + Impressão <span class="preco">(R$2.500+)</span></h3>
+            <ul>
+                <li>Gestão completa do Instagram</li>
+                <li>Criação de conteúdo + anúncios + artes impressas</li>
+                <li>Impressão e instalação de 1 material físico por mês (banner/adesivo)</li>
+                <li>Atendimento direto + relatórios semanais</li>
+            </ul>
+        </div>
+
+        <div class="pacote amarelo" style="color:#222;">
+            <h3>🟡 Serviços avulsos</h3>
+            <ul>
+                <li>Impressão de lona: R$45/m²</li>
+                <li>Adesivo impresso: R$55/m²</li>
+                <li>Instalação: sob orçamento</li>
+                <li>Criação de arte: R$60 a R$200 por peça</li>
+                <li>Reels profissional: R$150–R$300</li>
+                <li>Logo: a partir de R$300</li>
+            </ul>
+        </div>
+    </section>
+</div>
+
+<!-- Botão WhatsApp fixo -->
+<a class="btn-whatsapp" href="https://wa.me/message/HPVYNZT5UKQ5L1" target="_blank" rel="noopener noreferrer" aria-label="Entre em contato conosco via WhatsApp">
+    Entre em contato conosco
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >
+        <path d="M20.52 3.48a11.84 11.84 0 00-16.73 0 11.75 11.75 0 00-3.28 8.27c0 2.12.56 4.18 1.63 6A11.83 11.83 0 0012 23.93a11.9 11.9 0 006.78-1.95l.02-.01 2.68 1.29-1.29-2.67.02-.02A11.9 11.9 0 0024 12a11.75 11.75 0 00-3.48-8.52zm-8.12 15.57a9.79 9.79 0 01-5.28-1.6l-.38-.27-3.15.83.84-3.09-.27-.38a9.78 9.78 0 011.58-13.76 9.79 9.79 0 0113.82 1.46 9.77 9.77 0 01.04 12.29 9.75 9.75 0 01-9.85 4.22zm5.18-6.53c-.28-.14-1.66-.81-1.92-.91s-.46-.14-.65.14-.75.91-.92 1.1-.34.21-.62.07a7.31 7.31 0 01-2.15-1.32 8.23 8.23 0 01-1.52-1.88c-.16-.28 0-.43.12-.57.12-.12.28-.32.42-.48a1.6 1.6 0 00.28-.46.57.57 0 00-.03-.45c-.08-.14-.65-1.57-.89-2.14s-.47-.5-.65-.51-.43-.01-.67-.01a1.09 1.09 0 00-.8.38 3.39 3.39 0 00-1 2.46c0 1.45.87 2.85 1 3.05s1.73 2.62 4.2 3.67a14.41 14.41 0 001.96.83c.26.11.51.05.7-.03s1.27-.58 1.45-1.14.18-1.07.13-1.18-.35-.18-.63-.32z"/>
+    </svg>
+</a>
+
+<footer>
+    &copy; 2024 Efeito Visual Studios - Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
